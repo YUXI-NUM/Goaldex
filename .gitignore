@@ -1,0 +1,9 @@
+data/
+logs/
+outputs/
+third_party/
+__pycache__/
+*.egg-info/
+*.pt
+!**/keypoints/*.pt
+docs/
